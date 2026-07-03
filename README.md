@@ -2,6 +2,8 @@
 
 帮一个宠主把自己猫咪的健康管明白的工具。纯本地、无账号、离线可用的 PWA。
 
+**在线体验:https://pepperrrrr.github.io/pet-health-keeper/** (push 到 main 分支后由 GitHub Actions 自动构建部署)
+
 **v1 核心闭环:疫苗 / 驱虫 / 用药的智能提醒 + 宠物健康档案。**
 
 ## 技术栈
